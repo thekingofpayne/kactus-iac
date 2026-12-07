@@ -1,0 +1,5 @@
+# Namespace du site : « kactus- » suivi des initiales (fiche d'environnement).
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: kactus-mw

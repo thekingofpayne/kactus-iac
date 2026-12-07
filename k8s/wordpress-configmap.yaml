@@ -1,0 +1,9 @@
+# Réglages non secrets du site : où trouver la base, et sous quel nom.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: wordpress
+data:
+  WORDPRESS_DB_HOST: mariadb:3306
+  WORDPRESS_DB_NAME: wordpress
+  WORDPRESS_DB_USER: wordpress

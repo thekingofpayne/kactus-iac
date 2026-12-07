@@ -1,0 +1,13 @@
+# Volume persistant des médias envoyés sur le site (wp-content/uploads).
+# Le code, lui, vient toujours de l'image : la version affichée suit l'image.
+# ReadWriteOnce = un seul nœud à la fois : les 2 Pods le partagent car ils sont
+# sur le même nœud. Sur plusieurs nœuds, il faudrait un volume ReadWriteMany.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: wordpress-uploads
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 2Gi

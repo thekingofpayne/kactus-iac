@@ -1,0 +1,19 @@
+# Assemblage Kustomize du site Kactus : `kubectl apply -k k8s/`
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# Tous les objets ci-dessous sont placés dans ce namespace.
+namespace: kactus-mw
+
+resources:
+  - namespace.yaml
+  # Base de données
+  - mariadb-secret.yaml
+  - mariadb-service.yaml
+  - mariadb-statefulset.yaml
+  # Site WordPress
+  - wordpress-configmap.yaml
+  - wordpress-secret.yaml
+  - wordpress-pvc.yaml
+  - wordpress-deployment.yaml
+  - wordpress-service.yaml

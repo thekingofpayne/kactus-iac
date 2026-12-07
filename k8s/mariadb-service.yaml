@@ -1,0 +1,15 @@
+# Service « headless » (sans adresse virtuelle) : le nom « mariadb » mène
+# directement au Pod de la base. Pas de NodePort : la base reste interne au cluster.
+apiVersion: v1
+kind: Service
+metadata:
+  name: mariadb
+  labels:
+    app: mariadb
+spec:
+  clusterIP: None
+  selector:
+    app: mariadb
+  ports:
+    - name: mysql
+      port: 3306
