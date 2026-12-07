@@ -7,25 +7,25 @@ Pour chaque décision : ce qui était proposé, ce que j'ai retenu, et pourquoi.
 ### 1. Système de la VM
 
 - **Proposé :** une VM Ubuntu ou Debian, avec accès à Internet (fiche d'environnement).
-- **Retenu :**
-- **Pourquoi :**
+- **Retenu :** Linux Oracle 9 
+- **Pourquoi :** 24/24 7/7 En ligne et fonctionnel
 
 ### 2. Processeur de la VM
 
 - **Proposé :** rien de précisé par la fiche d'environnement.
-- **Retenu :**
-- **Pourquoi :**
+- **Retenu :** ..
+- **Pourquoi :** ..
 
 ### 3. Mémoire du cluster et kdump
 
 - **Proposé :** mémoire du cluster = mémoire de la VM moins 2 Go (fiche d'environnement).
-- **Retenu :**
-- **Pourquoi :**
+- **Retenu :** ..
+- **Pourquoi :** ..
 
 ### 4. Accès à Docker sans sudo
 
 - **Proposé :** rien dans le sujet ; Minikube refuse de tourner en root avec le pilote Docker.
-- **Retenu :**
+- **Retenu :** 
 - **Pourquoi :**
 
 ### 5. Options de démarrage de Minikube
